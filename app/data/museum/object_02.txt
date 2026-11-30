@@ -1,0 +1,15 @@
+Object ID: OBJECT_02
+Name: Stone Sculpture of Garuda
+Category: Religious Sculpture / Stone Relief
+Historical Period: Polonnaruwa Period (11th – 13th Century CE)
+Material: Carved Stone (Granite / Gneiss)
+Description:
+Carved in high relief against an arched stone slab, Garuda is shown with a human torso and face framed by two large, stylized wings with layered feathers. He wears a tall, conical crown (kirita-mukuta) and elongated ear ornaments. Positioned in a kneeling posture (alidhasana or heroic kneeling stance) with one knee raised and the other bent beneath him, his hands are pressed together at his chest in Anjali Mudra, a gesture of deep devotion and reverence.
+Historical Importance:
+This artifact highlights the rich religious syncretism and South Indian artistic influences present in Sri Lanka during the Polonnaruwa Kingdom. Following the Chola invasions and subsequent Sinhalese restoration, Hindu temples (Devales) were built alongside Buddhist monuments, leading to the widespread creation of Hindu deity sculptures and attendant figures like Garuda.
+Cultural Significance:
+In Hindu temples, sculptures of Garuda in Anjali Mudra are traditionally placed directly facing the main shrine of Vishnu, serving as an eternal devotee and guardian.
+Museum Location: Colombo National Museum
+Source: Unity Inspector Metadata; World Images confirms a 12th-century Polonnaruwa origin for a Garuda relief in the Colombo National Museum .
+Additional Descriptive Text:
+The Garuda is the vahana (divine mount) of Lord Vishnu. His depiction in a kneeling, prayerful pose (Anjali Mudra) rather than a aggressive stance signifies his role as the supreme devotee, ready to serve his master. The stylistic features, particularly the Kirita-Mukuta crown and the treatment of the wings, show strong Chola and South Indian influences typical of the Polonnaruwa period.

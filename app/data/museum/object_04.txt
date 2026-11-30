@@ -1,0 +1,15 @@
+Object ID: OBJECT_04
+Name: Standing Sculpture of Lord Vishnu
+Category: Stone Sculpture / Religious & Archaeological Art
+Historical Period: Vijayangara Period (circa 14th–16th Century CE) / Polonnaruwa influence
+Material: Carved Granite / Hard Stone
+Description:
+Carved in high relief from a single block of stone, the deity stands upright in a rigid, symmetrical frontal posture (samabhanga / samapada). He wears a tall conical crown (kirita mukuta), elaborate necklaces, armlets, and a pleated lower garment (dhoti) secured by a jeweled waistband. His upper right hand holds a flaming discus (Sudarshana Chakra), and his upper left hand holds a conch shell (Panchajanya Shankha). His lower right hand is raised in the gesture of reassurance and protection (abhaya mudra), while his lower left hand rests atop a heavy club or mace (Kaumodaki Gada).
+Historical Importance:
+This sculpture illustrates the deep historical, artistic, and religious exchanges between South India and Sri Lanka. During the Chola, Polonnaruwa, and Vijayangara eras, Dravidian architectural and sculptural traditions flourished on the island, leading to the establishment of numerous Hindu shrines (devales) alongside Buddhist monasteries and shaping medieval Sri Lankan sacred art.
+Cultural Significance:
+In Hindu tradition, Vishnu is the preserver and protector of the universe within the Trimurti (alongside Brahma and Shiva). The attributes held (Conch, Discus, Mace) are his primary symbols of divine power and authority.
+Museum Location: Colombo National Museum
+Source: Unity Inspector Metadata; General iconographic studies of Vishnu confirm the Samabhanga pose and attributes (Shankha, Chakra, Gada) as standard for southern Indian and Sri Lankan stone sculptures .
+Additional Descriptive Text:
+The rigid, frontal Samabhanga posture is typical of Vijayangara-era stone sculpture, which favored a more monumental and less fluid stance compared to earlier Chola bronzes. The presence of the Abhaya Mudra (lower right hand) indicates a benevolent aspect, reassuring devotees. This statue likely served as a primary deity in a stone temple (stone devales are common in later Sri Lankan Hindu architecture).

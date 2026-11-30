@@ -1,0 +1,15 @@
+Object ID: OBJECT_01
+Name: Statue of the Hindu Goddess Durga
+Category: Religious Sculpture / Hindu Antiquities
+Historical Period: Late Anuradhapura Period (9th–10th Century CE)
+Material: Carved Stone (Granite / Gneiss)
+Description:
+Carved in high relief against an oval stone stele, the goddess stands in a graceful, slightly flexed posture (tribhanga) on a lotus pedestal. She is depicted with eight arms (Ashtabhuja) radiating outward, originally holding divine weapons and symbols—including a conch, discus, sword, shield, and bow—with her lower right hand resting on her hip (khatasta mudra) and her lower left hand resting atop a club or weapon. She is adorned with a tall conical crown (karanda makuta), large circular ear ornaments (patrakundalas), layered necklaces, armlets, bangles, anklets, and a finely pleated lower garment (dhoti) secured by an elaborate waist girdle.
+Historical Importance:
+Excavated in Anuradhapura (reportedly in 1903), this sculpture provides vital archaeological evidence of religious pluralism and active Hindu worship within Sri Lanka's ancient Buddhist capital prior to the Chola conquest. Artistically, it demonstrates the strong cultural and stylistic exchange between Sri Lanka and South India (reflecting late Pallava and early Chola sculptural traditions).
+Cultural Significance:
+In Tamil Shaiva and Sangam traditions, this victorious martial form of Durga is also revered as Korravai, the ancient goddess of war and victory. This highlights the deep-rooted Hindu-Buddhist cultural syncretism in Sri Lanka.
+Museum Location: Colombo National Museum (likely Stone Antiquities Gallery / Hindu Section)
+Source: Unity Inspector Metadata; World Images (San Jose State University) corroborates the 10th century Anuradhapura origin and Colombo National Museum location .
+Additional Descriptive Text:
+The eight-armed depiction is significant in iconography, representing the goddess's ability to protect the universe from all directions. The syncretic worship of Durga/Korravai in Anuradhapura suggests a cosmopolitan society where Buddhist and Hindu traditions coexisted centuries before the Polonnaruwa era.
